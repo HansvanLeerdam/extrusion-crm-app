@@ -13429,6 +13429,25 @@
         "notes": "6 and 8\" presses",
         "notebook": ""
       }
+    },
+    {
+      "id": "client-1796382987247",
+      "name": "Malabar Extrusions",
+      "country": "India",
+      "clientType": "Extruder",
+      "contacts": [
+        {
+          "contact": "Jaison James",
+          "position": "General Manager",
+          "email": "jaison@malabarextrusions.com",
+          "phone": ""
+        }
+      ],
+      "details": {
+        "address": "",
+        "notes": "",
+        "notebook": ""
+      }
     }
   ],
   "partners": [
