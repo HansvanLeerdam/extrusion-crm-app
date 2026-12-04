@@ -13448,6 +13448,25 @@
         "notes": "Small presses from 4 to 7-inch (6 presses in total)",
         "notebook": ""
       }
+    },
+    {
+      "id": "client-1796390535045",
+      "name": "Pelican Technomet Pvt Ltd.",
+      "country": "India",
+      "clientType": "Extruder",
+      "contacts": [
+        {
+          "contact": "Yash Shrimanker",
+          "position": "Director",
+          "email": "Yash@Pelicantechnomet.com",
+          "phone": "+91 98250 77767 "
+        }
+      ],
+      "details": {
+        "address": "",
+        "notes": "",
+        "notebook": ""
+      }
     }
   ],
   "partners": [
