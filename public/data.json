@@ -13431,25 +13431,6 @@
       }
     },
     {
-      "id": "client-1796382987247",
-      "name": "Malabar Extrusions",
-      "country": "India",
-      "clientType": "Extruder",
-      "contacts": [
-        {
-          "contact": "Jaison James",
-          "position": "General Manager",
-          "email": "jaison@malabarextrusions.com",
-          "phone": ""
-        }
-      ],
-      "details": {
-        "address": "",
-        "notes": "",
-        "notebook": ""
-      }
-    },
-    {
       "id": "client-1796383056472",
       "name": "Malabar Extrusions Pvt. Ltd.",
       "country": "India",
