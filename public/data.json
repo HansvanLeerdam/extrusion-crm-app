@@ -14217,6 +14217,15 @@
       "productId": "Training",
       "startDate": "2026-11-17",
       "status": "Send proposal"
+    },
+    {
+      "id": "project-08e7c5ad-de62-49f1-a180-27247191535d",
+      "name": "APS",
+      "clientId": "96",
+      "partnerId": "2",
+      "productId": "Software",
+      "startDate": "2026-10-08",
+      "status": "Waiting for reply"
     }
   ],
   "followups": [
@@ -14659,6 +14668,15 @@
       "partnerId": "1",
       "productId": "Training",
       "nextDate": "2026-11-30",
+      "action": "Initial follow-up for new project"
+    },
+    {
+      "id": "followup-0a2d4d31-38b0-44f7-8ddd-4083fa4cc24e",
+      "clientId": "96",
+      "projectId": "project-08e7c5ad-de62-49f1-a180-27247191535d",
+      "partnerId": "2",
+      "productId": "Software",
+      "nextDate": "2026-12-14",
       "action": "Initial follow-up for new project"
     }
   ],
