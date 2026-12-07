@@ -14446,15 +14446,6 @@
       "action": "Send info"
     },
     {
-      "id": "followup-8fc250b5-8d65-47e8-8d74-84539af9ef01",
-      "clientId": "780",
-      "projectId": "project-c8c33666-0f4a-44a3-8b6e-9346b7e71972",
-      "partnerId": "1",
-      "productId": "Training",
-      "nextDate": "2026-12-14",
-      "action": "Training at later stage"
-    },
-    {
       "id": "followup-5d872db2-2f2a-464f-9b01-14a364722665",
       "clientId": "client-1791706537471",
       "projectId": "project-eb304e1a-e9e1-4913-8d47-46409c6f2959",
