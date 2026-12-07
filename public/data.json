@@ -14338,15 +14338,6 @@
       "action": "Waiting for reply"
     },
     {
-      "id": "followup-5c34af26-7c7b-4720-8303-f54844c609b5",
-      "clientId": "148",
-      "projectId": "project-4c00860f-7721-48b3-96d2-50b62a8d149a",
-      "partnerId": "2",
-      "productId": "Software",
-      "nextDate": "2026-11-23",
-      "action": "Plan visit if interested"
-    },
-    {
       "id": "followup-1543ba7d-d846-4f78-9980-55f4c9b443ef",
       "clientId": "162",
       "projectId": "project-6ecfc9d9-5d43-4564-9357-dd76f5407a54",
