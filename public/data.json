@@ -14491,15 +14491,6 @@
       "action": "Send access to demo?"
     },
     {
-      "id": "followup-39a9bafb-64c9-4981-8cbc-7978f3fc1d03",
-      "clientId": "477",
-      "projectId": "project-176de3ca-7c98-4a37-b1cd-89e3961bc016",
-      "partnerId": "1",
-      "productId": "Training",
-      "nextDate": "2026-11-26",
-      "action": "Trial Webinar"
-    },
-    {
       "id": "followup-085c5fe9-8fd2-4a52-80c0-a14c48e0ca1e",
       "clientId": "199",
       "projectId": "project-24923286-6387-4123-898f-d2e9db53850c",
