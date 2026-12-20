@@ -14383,15 +14383,6 @@
       "action": "Waiting for reply"
     },
     {
-      "id": "followup-310d61d1-911e-48d2-ac25-634889d75247",
-      "clientId": "599",
-      "projectId": "project-44749c08-0752-4ad4-af13-1831e1995e4b",
-      "partnerId": "2",
-      "productId": "Software",
-      "nextDate": "2026-11-18",
-      "action": "Waiting for reply"
-    },
-    {
       "id": "followup-9dc6ee13-f900-4bdf-86b4-bcd14de32f4f",
       "clientId": "client-1791706633241",
       "projectId": "project-a8d82668-275e-43f8-a630-4ab5f4161b0d",
